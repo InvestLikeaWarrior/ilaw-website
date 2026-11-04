@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get the Free Financial Character Sheet — Invest Like a Warrior</title>
+<meta name="description" content="Score your six financial abilities on one page. Free printable Financial Character Sheet — find your weakest stat. That's your first quest.">
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-BL0E8Z8863"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-BL0E8Z8863');
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: Georgia, 'Times New Roman', serif;
+    background: #f7f3ea; color: #1c1a16;
+    padding: 16px 12px 40px;
+  }
+  .wrap { max-width: 640px; margin: 0 auto; }
+  header.banner {
+    border: 3px double #1c1a16; border-radius: 8px; background: #fffdf8;
+    text-align: center; padding: 18px 12px 14px; margin-bottom: 12px;
+  }
+  header.banner .brand { font-family: Cinzel, Georgia, serif; letter-spacing: 4px; font-size: 13px; }
+  header.banner h1 { font-family: Cinzel, Georgia, serif; font-size: 28px; letter-spacing: 1px; margin: 6px 0 4px; }
+  header.banner .tag { font-style: italic; color: #5a4a2f; font-size: 15px; }
+  .card {
+    border: 2px solid #1c1a16; border-radius: 8px; background: #fffdf8;
+    padding: 14px 16px; margin-bottom: 12px;
+  }
+  .card h2 {
+    font-family: Cinzel, Georgia, serif; font-size: 16px; letter-spacing: 2px;
+    border-bottom: 1px solid #1c1a16; padding-bottom: 5px; margin-bottom: 8px;
+  }
+  .card ul { margin: 0 0 4px 20px; font-size: 15px; }
+  .card ul li { margin-bottom: 6px; }
+  .card ul li b { font-family: Cinzel, Georgia, serif; font-size: 13px; letter-spacing: 1px; }
+  .embed-card {
+    border: 2px solid #8a6d3b; border-radius: 8px; background: #fffdf0;
+    padding: 16px; margin-bottom: 12px; text-align: center;
+  }
+  .embed-card .cta {
+    font-family: Cinzel, Georgia, serif; font-size: 17px; letter-spacing: 1px;
+    margin-bottom: 10px;
+  }
+  .privacy { font-style: italic; color: #5a4a2f; font-size: 13px; margin-top: 10px; }
+  .alt {
+    text-align: center; font-size: 14.5px; margin-bottom: 12px;
+  }
+  .alt a { color: #8a6d3b; font-weight: bold; }
+  footer { text-align: center; font-style: italic; color: #5a4a2f; font-size: 13px; margin-top: 16px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="banner">
+    <div class="brand">INVEST LIKE A WARRIOR</div>
+    <h1>KNOW YOUR SIX SCORES</h1>
+    <div class="tag">Score your six financial abilities on one page. Find your weakest stat. That's your first quest.</div>
+  </header>
+
+  <div class="card">
+    <h2>WHAT YOU'LL GET</h2>
+    <ul>
+      <li><b>PAGE 1 —</b> your at-a-glance sheet: six ability scores, goals, income, and assets.</li>
+      <li><b>PAGE 2 —</b> the Debt Ledger: every debt listed, minimums and rates, payoff order.</li>
+      <li><b>PAGE 3 —</b> how to calculate your scores, step by step. Toss it when you're done.</li>
+    </ul>
+  </div>
+
+  <div class="embed-card" id="kitEmbed">
+    <div class="cta">ENTER YOUR EMAIL — THE SHEET IS FREE</div>
+    <!-- ============================================================
+         KIT EMBED: paste the "Character Sheet — Site Embed" JavaScript
+         snippet here (verbatim, exactly as Kit provides it).
+         ============================================================ -->
+  </div>
+  <div class="privacy" style="text-align:center; margin-bottom:12px;">One email with the sheet. Unsubscribe anytime.</div>
+
+  <div class="alt">Prefer to do it online? <a href="calculator.html">Try the web calculator &rarr;</a></div>
+
+  <footer>Invest Like a Warrior · Educational, not personalized financial advice.</footer>
+</div>
+
+<script>
+  // Fire a GA event when the embedded Kit form is submitted.
+  document.getElementById('kitEmbed').addEventListener('submit', function () {
+    if (typeof gtag === 'function') gtag('event', 'sheet_signup', { method: 'site_embed' });
+  }, true);
+</script>
+</body>
+</html>
